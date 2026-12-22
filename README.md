@@ -28,7 +28,7 @@ The data files are not uploaded here because they are big. Download them from th
 
 Task: collect sensor history with machine IDs, failure events and maintenance records, make manifests, define observation windows and keep some machines separate for testing.
 
-What I did (code is in `week01/week01_manifest.py`):
+What I did (code is in `week-01/week01_manifest.py`):
 
 1. Loaded all 5 files and converted the date columns.
 2. Made a manifest file with one row per machine. It has the machine model, age, start and end date of data, number of readings, number of failures and maintenance records, failure dates and which components failed.
@@ -51,7 +51,7 @@ The full labelled sensor file (sensor_labels.csv) is about 94 MB so I did not up
 
 ```
 pip install pandas numpy
-python week01/week01_manifest.py
+python week-01/week01_manifest.py
 ```
 
 Put the 5 csv files in the `data` folder before running.
